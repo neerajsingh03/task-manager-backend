@@ -16,7 +16,7 @@ A RESTful API for task management with authentication, RBAC, and real-time updat
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/task-manager-backend.git
+git clone https://github.com/neerajsingh03/task-manager-backend.git
 cd task-manager-backend
 2. Install Dependencies
 Bash
